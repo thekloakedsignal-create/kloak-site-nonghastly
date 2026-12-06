@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: kloak-site-nonghastly
+    runtime: node
+    plan: free
+    branch: "main"
+    buildCommand: "npm install"
+    startCommand: npm start
+    autoDeployTrigger: "off"
